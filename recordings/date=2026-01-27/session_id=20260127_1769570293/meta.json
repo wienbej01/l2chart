@@ -1,0 +1,24 @@
+{
+  "counts": {
+    "depth": 57658,
+    "quotes": 28829,
+    "trades": 0
+  },
+  "data_quality": {
+    "depth_gap_threshold_s": 1.0,
+    "depth_gaps": 2751,
+    "dropped_events": 0,
+    "unknown_aggressor": 0,
+    "unknown_aggressor_frac": 0.0
+  },
+  "session_date": "2026-01-27",
+  "session_id": "20260127_1769570293",
+  "symbols": [
+    "INTC",
+    "NTLA",
+    "GM"
+  ],
+  "threshold_pack_id": "us_equity_top10_v1",
+  "ts_end": 1769551260.366595,
+  "ts_start": 1769523990.033167
+}

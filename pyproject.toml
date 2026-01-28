@@ -1,0 +1,28 @@
+[project]
+name = "l2viz"
+version = "0.1.0"
+description = "L2 visualization + replay module (data sourced from l2-scalping)."
+requires-python = ">=3.11"
+readme = "README.md"
+dependencies = [
+    "pyarrow>=12.0.0",
+    "PyYAML>=6.0",
+    "PySide6>=6.6.0",
+    "numpy>=1.24.0",
+    "pyqtgraph>=0.13.4",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

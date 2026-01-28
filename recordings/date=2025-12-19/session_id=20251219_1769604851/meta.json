@@ -1,0 +1,28 @@
+{
+  "bars": {
+    "1m": 0,
+    "2m": 0,
+    "5m": 0
+  },
+  "counts": {
+    "depth": 0,
+    "quotes": 0,
+    "trades": 0
+  },
+  "data_quality": {
+    "depth_gap_threshold_s": 1.0,
+    "depth_gaps": 0,
+    "dropped_events": 0,
+    "unknown_aggressor": 0,
+    "unknown_aggressor_frac": 0.0
+  },
+  "session_date": "2025-12-19",
+  "session_id": "20251219_1769604851",
+  "symbols": [
+    "BA",
+    "AXP"
+  ],
+  "threshold_pack_id": "us_equity_top10_v1",
+  "ts_end": null,
+  "ts_start": null
+}

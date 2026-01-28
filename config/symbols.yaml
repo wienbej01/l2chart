@@ -1,0 +1,4 @@
+source: selection_log
+selection_log_dir: /home/jacobw/intraday_stack/data/daily_sip
+# Optional fixed overrides (if set, these take precedence over selection_log)
+# symbols: ["AAPL", "MSFT", "NVDA"]

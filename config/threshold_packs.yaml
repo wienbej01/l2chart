@@ -1,0 +1,18 @@
+us_equity_top10_v1:
+  description: "Placeholder thresholds for top-10 L2 (override per symbol as needed)."
+  void_min_sz: 200
+  sweep_min_travel_ticks: 4
+  sweep_max_time_ms: 500
+  min_aggr_shares: 1000
+  pull_ratio_min: 0.7
+  key_levels:
+    zone_ticks: 1
+    absorption_window_s: 20
+    pull_window_s: 5
+    refill_window_s: 30
+    absorption_score_min: 1000
+    refill_min_count: 2
+  data_quality:
+    max_quote_stale_ms: 750
+    max_depth_gap_ms: 1000
+    max_unknown_aggr_frac: 0.35

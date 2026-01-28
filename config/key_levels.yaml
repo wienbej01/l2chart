@@ -1,0 +1,4 @@
+provider: polygon
+polygon_base_url: https://api.polygon.io
+api_key_env: POLYGON_API_KEY
+pdh_pdl_lookback_days: 7
